@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-Passionate about building intelligent, user-focused software through machine learning, backend engineering and interactive applications.
+Passionate about building intelligent, user-focused software 
 </p>
 
 ---
