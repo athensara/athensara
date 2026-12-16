@@ -53,11 +53,6 @@ Passionate about building intelligent, user-focused software
 
 ---
 
-## 🚀 Featured Projects
-
-Coming soon 🏃‍♀️🏃‍♀️
-
-
 ## 🌟 Currently Working On
 
 - 📚 Break Through Tech AI Fellowship projects
